@@ -10,13 +10,13 @@ exports.CatalogModule = void 0;
 const common_1 = require("@nestjs/common");
 const cqrs_1 = require("@nestjs/cqrs");
 const create_catalog_1 = require("./features/v1/create-catalog/create-catalog");
-const rabbitmqModule_1 = require("../modules/rabbitmq/rabbitmqModule");
+const rabbitmq_module_1 = require("../modules/rabbitmq/rabbitmq.module");
 let CatalogModule = class CatalogModule {
 };
 exports.CatalogModule = CatalogModule;
 exports.CatalogModule = CatalogModule = __decorate([
     (0, common_1.Module)({
-        imports: [cqrs_1.CqrsModule, rabbitmqModule_1.RabbitmqModule],
+        imports: [cqrs_1.CqrsModule, rabbitmq_module_1.RabbitmqModule],
         controllers: [create_catalog_1.CatalogController],
         providers: [create_catalog_1.CreateCatalogHandler],
         exports: [],
