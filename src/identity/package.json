@@ -1,6 +1,6 @@
 {
-    "name": "booking-microservices-nestjs",
-    "description": "booking-microservices-nestjs",
+    "name": "identity",
+    "description": "identity service",
     "version": "1.0.0",
     "main": "src/main.ts",
     "author": "Meysam Hadeli",
