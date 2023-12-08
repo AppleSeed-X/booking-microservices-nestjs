@@ -7,7 +7,6 @@ import {JwtModule} from "@nestjs/jwt";
 import configs from "building-blocks/configs/configs";
 import {OpenTelemetryModule} from "building-blocks/openTelemetry/open-telemetry.module";
 import {JwtStrategy} from "building-blocks/passport/jwt.strategy";
-import {ConfigModule} from "@nestjs/config";
 import {PassengerModule} from "./passenger/passenger.module";
 
 @Module({
